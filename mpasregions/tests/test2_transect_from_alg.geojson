@@ -1,0 +1,54 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "test from transect algorithm",
+        "tags": "Labrador_Sea;Davis_Strait",
+        "object": "region",
+        "component": "ocean",
+        "author": "Kaila Uyeda"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              90.0,
+              90.0
+            ],
+            [
+              180.0,
+              54.0
+            ],
+            [
+              180.0,
+              18.0
+            ],
+            [
+              270.0,
+              -18.0
+            ],
+            [
+              180.0,
+              18.0
+            ],
+            [
+              90.0,
+              -18.0
+            ],
+            [
+              0.0,
+              18.0
+            ],
+            [
+              0.0,
+              54.0
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    }
+  ]
+}
